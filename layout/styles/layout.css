@@ -1,0 +1,145 @@
+@charset "utf-8";
+body {margin: 0; padding: 0; min-height: 100vh; display: flex; flex-direction: column;}
+a {text-decoration: none; color: black;}  /*Removes the bottom line from links.*/
+#searchform {float: left; margin: 10px 10px 5px 40px;}
+form {font-size: 120%; font-family: Verdana, Geneva, Tahoma, sans-serif;}
+.clearfix {clear:both;}  /*Fixes the float.*/
+.centered td {text-align: center;}
+
+/*Menu which will guide visitors*/
+#main_nav ul li {float: left; margin: 10px 5px; list-style-type: none; align-items: center; font-size: larger; padding: 1%; color: white;}
+#main_nav ul li a {color: white;}
+#main_nav ul ul{position:absolute; width:50%; text-transform:none; z-index:9999;}
+#main_nav li{display:inline-block; position:relative; margin:0 15px 0 0; padding:0;}
+#main_nav li:last-child{margin-right:0;}
+#main_nav li li{width:100%; margin:0; background-color: rgb(27, 27, 27);}
+#main_nav li a{display:block; padding: 0;}
+#main_nav li li a{border:solid; border-width:0 0 1px 0;}
+#main_nav li li a, #main_nav li li .drop{display:block; margin:0; font-size: large;}
+#main_nav .drop::after {content:"\f0d7"; top:35px; left:5px;}
+#main_nav li li .drop::after{top:15px; left:5px;}
+#main_nav ul ul{visibility:hidden; opacity:0;}
+#main_nav ul li:hover > ul{visibility:visible; opacity:1;}
+#main_nav ul li:hover {background-color: rgb(27, 27, 27); transition: 0.3s;}
+#main_nav ul li li:hover {background-color: white;}
+#main_nav ul li li a:hover {color: black;}
+#searchform form {margin: 3% 0 0 0;}
+
+/*Header*/
+#header {width:65.26315%; margin: 10% 15% 0 15%;}
+#header h1 {text-align: center;}
+#header h1 a {font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;}
+
+/*Button*/
+.btn, .btn_not_sized_edit, .btn_not_sized_delete, .btn_blue_theme, .btn_blue_theme_delete
+    {font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+.btn, .btn_blue_theme {height: 10%; width: 30%;}
+.btn {background-color: orangered;}
+.btn_not_sized_edit {padding: 25% 10%;}
+.btn_not_sized_delete {padding: 15% 10%;}
+.btn_blue_theme, .btn_blue_theme_delete {background-color: rgb(61, 232, 255);}
+.btn_blue_theme {padding: 1% 1%;}
+.btn_blue_theme_delete {padding: 3% 3%;}
+.btn:hover, .btn_not_sized_edit:hover .btn_not_sized_delete:hover {background-color: rgb(207, 55, 0); transition: 0.3s;}
+.btn_blue_theme:hover, .btn_blue_theme_delete:hover {background-color: blue; transition: 0.3s;}
+.btn_roundy {border-radius: 10%;}
+.btn_search {background-color: white; border: 0;}
+
+
+/*The reason all pages got their own place below and not together is so some pages can have different themes.*/
+
+/*Home page*/
+.page_home {flex-direction: row; flex-wrap: wrap;}
+.page_home header {background-color: rgb(201, 171, 109);}
+.page_home .message_tab {border: 10px solid rgb(122, 96, 69);}
+
+/*Announcements page*/
+.page_announcements header {background-color: coral;}
+.page_announcements table {width:65.26315%; margin: 5% 15% 3% 15%; background-color: coral;}
+
+/*About page*/
+.page_about header {background-color: gray;}
+.page_about .message_tab {border: 10px solid gray;}
+
+/*Contacts page*/
+.page_contacts header {background-color: gray;}
+.page_contacts .message_tab {border: 10px solid gray;}
+.page_contacts ul {list-style-type: none;}
+.page_contacts img {max-width: 10%; height: auto;}
+.page_contacts .info {font-size: 200%;}
+
+/*Pages only the Admin can enter*/
+.page_admin header {background-color: coral;}
+.page_admin ._form, .page_admin table {width:65.26315%; margin: 5% 15% 3% 15%; background-color: coral;}
+.page_admin img {width: 75%; height: auto; margin: 5%;}
+
+/*Register, Login and Reset the password pages*/
+.page_regist header, .page_login header, .page_resetpass header {background-color: coral;}
+.page_regist ._form, .page_regist table, .page_login ._form, .page_login table, .page_resetpass ._form, .page_resetpass table
+{width:65.26315%; margin: 5% 15% 3% 15%; background-color: coral;}
+.login_form p, .regist_form p, .reset_password_form p {font-family: 'Times New Roman', Times, serif;}
+.login_form a, .regist_form a {background-color: rgb(223, 223, 223); padding: 0.5%; border-radius: 10%;}
+
+/*Show Announcement page*/
+.page_show_announcement header {background-color: coral;}
+.page_show_announcement .message_tab {width:65.26315%; margin: 5% 15% 3% 15%; border: 10px solid coral;}
+.page_show_announcement .message_tab h3 {text-align: center;}
+
+/*Category page*/
+.page_show_category header {background-color: rgb(61, 128, 255);}
+.page_show_category table {width:65.26315%; margin: 5% 15% 3% 15%; background-color: rgb(61, 128, 255); font-size: 110%;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;}
+.page_show_category img {width: 75%; height: auto; margin: 5%;}
+
+/*Game Article page*/
+.page_show_game header {background-color: rgb(61, 128, 255);}
+.page_show_game ._form {width:65.26315%; margin: 5% 15% 3% 15%; background-color: rgb(61, 128, 255);}
+.page_show_game form p {padding: 5% 5%; font-family: Georgia, 'Times New Roman', Times, serif; font-size: large;}
+
+/*Search page*/
+.page_search header {background-color: coral;}
+.page_search table {width:65.26315%; margin: 5% 15% 3% 15%; background-color: coral;}
+.page_search img {max-width: 60%; height: auto; margin: 5%;}
+.page_search .no_results {font-size: larger; font-weight: bold; font-family:'Times New Roman', Times, serif;}
+
+/*Errors During Login and Register*/
+.login_err {width:65.26315%; margin: 5% 15% 3% 15%; font-size: larger;}
+.invalid-feedback, .login_err {background-color: red;}
+
+/*Announcements Tab*/
+#announcement {width: 30%; margin: 5% 0 0 15%; background-color: rgb(122, 96, 69);}
+#announcement table {width: 100%; float: left;}
+#announcement td {background-color: rgb(223, 223, 223);}
+#announcement a {color: black; list-style-type: none; font-size: large;}
+
+/*Registration Tab*/
+#registration {width: 30%; margin: 5% 5% 0 5%; background-color: rgb(122, 96, 69);}
+#registration th {text-align: center; width: 30%;}
+#registration td {text-align: center; background-color: rgb(223, 223, 223);}
+#registration td a {padding: 0 20%;}
+#registration .change_color td:hover {background-color: brown; transition: 0.2s;}
+
+/*Message tab*/
+.message_tab {width:65.26315%; margin: 5% 15% 5% 15%; background-color: white;}
+.message_tab h3, .message_tab p {padding-left: 3%; padding-right: 3%;}
+.message_tab p {font-size: large; font-weight: 500;}
+
+/*Game Article*/
+.game_article {width:65.26315%; margin: 5% 15% 0 15%; background-color: rgb(61, 128, 255);}
+.game_article h3 {text-align: center;}
+.game_article img {width:250px; height:auto; float:left; margin:20px;}
+.game_article p {text-align: justify; font-size: 120%; padding: 0 5%;}
+.game_article .sys_req {text-align: left; margin-left: 5%;}
+
+/*Comment Section*/
+.comment_section {width:65.26315%; margin: 5% 15% 3% 15%; background-color: rgb(61, 128, 255); font-size: 110%;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;}
+.comment_section td {padding: 0.3% 3%;}
+.comment_section .look_small {font-size: small;}
+
+/*Footer*/
+footer {border-width:6px 0 0 0; border-style:solid; border-top-color:black; background-color:rgb(27, 27, 27); height:200px; color:#fff;
+  bottom:0; margin-top: auto; width: 100%;}
+footer section {color: white; width:70%; margin:0 auto;}
+footer section div {height:auto; margin:0 auto; float:left; width:30%; padding:1%}
+footer section div h4 {font-weight:bold; font-size:1.3em;}
